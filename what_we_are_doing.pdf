@@ -1,0 +1,101 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 3603 >>
+stream
+0.05 g
+BT /F2 12.0 Tf 1 0 0 1 54.0 788.0 Tm (What We Are Doing in This Research Project) Tj ET
+0.35 g
+BT /F1 8.0 Tf 1 0 0 1 54.0 769.0 Tm (Performance Benchmarking of Java Collections Framework: Time and Space Complexity Study) Tj ET
+0.80 G 0.5 w 54.0 761.0 m 541.0 761.0 l S
+0.10 g
+BT /F2 9.0 Tf 1 0 0 1 54.0 745.0 Tm (Core Goal) Tj ET
+0.12 g
+BT /F1 8.0 Tf 1 0 0 1 54.0 733.0 Tm (We are writing a research paper comparing how Java's built-in data structures behave in theory \(Big-O\) versus how they actually perform) Tj ET
+0.12 g
+BT /F1 8.0 Tf 1 0 0 1 54.0 722.5 Tm (on a real machine. Hardware caching, resizing, memory layout, and garbage collection often create real differences under stress.) Tj ET
+0.10 g
+BT /F2 9.0 Tf 1 0 0 1 54.0 704.5 Tm (What We Will Do) Tj ET
+0.15 g
+BT /F2 8.0 Tf 1 0 0 1 56.0 692.5 Tm (\225) Tj ET
+0.12 g
+BT /F1 8.0 Tf 1 0 0 1 64.0 692.5 Tm (Pick scenarios: Test standard Java collections under normal and extreme workloads \(huge sizes, worst-case positions, heavy) Tj ET
+0.12 g
+BT /F1 8.0 Tf 1 0 0 1 64.0 682.0 Tm (deletions\).) Tj ET
+0.15 g
+BT /F2 8.0 Tf 1 0 0 1 56.0 670.0 Tm (\225) Tj ET
+0.12 g
+BT /F1 8.0 Tf 1 0 0 1 64.0 670.0 Tm (Verify correctness: Run automated checks first to confirm every test scenario behaves as expected.) Tj ET
+0.15 g
+BT /F2 8.0 Tf 1 0 0 1 56.0 658.0 Tm (\225) Tj ET
+0.12 g
+BT /F1 8.0 Tf 1 0 0 1 64.0 658.0 Tm (Measure time & space: Record warmed-up execution speed, memory used per item, wasted reserved space, and memory churn.) Tj ET
+0.15 g
+BT /F2 8.0 Tf 1 0 0 1 56.0 646.0 Tm (\225) Tj ET
+0.12 g
+BT /F1 8.0 Tf 1 0 0 1 64.0 646.0 Tm (Prepare data & test hypotheses: Clean the collected numbers and run statistical tests to verify whether differences are significant.) Tj ET
+0.15 g
+BT /F2 8.0 Tf 1 0 0 1 56.0 634.0 Tm (\225) Tj ET
+0.12 g
+BT /F1 8.0 Tf 1 0 0 1 64.0 634.0 Tm (Write the paper: Summarize the verified metrics, charts, and conclusions comparing theory vs. real behavior.) Tj ET
+0.10 g
+BT /F2 9.0 Tf 1 0 0 1 54.0 617.0 Tm (Example: Studying ArrayList) Tj ET
+0.12 g
+BT /F1 8.0 Tf 1 0 0 1 54.0 605.0 Tm (ArrayList stores items in a single resizable block of memory. When full, it allocates a larger block and copies everything over.) Tj ET
+0.15 g
+BT /F2 8.0 Tf 1 0 0 1 56.0 592.0 Tm (\225) Tj ET
+0.12 g
+BT /F1 8.0 Tf 1 0 0 1 64.0 592.0 Tm (Normal speed: Adding items at the end across thousands to millions of items, observing occasional resize slowdowns.) Tj ET
+0.15 g
+BT /F2 8.0 Tf 1 0 0 1 56.0 580.0 Tm (\225) Tj ET
+0.12 g
+BT /F1 8.0 Tf 1 0 0 1 64.0 580.0 Tm (Extreme time \(front shifts\): Inserting or deleting at the start forces every remaining item to shift, sharply hurting speed.) Tj ET
+0.15 g
+BT /F2 8.0 Tf 1 0 0 1 56.0 568.0 Tm (\225) Tj ET
+0.12 g
+BT /F1 8.0 Tf 1 0 0 1 64.0 568.0 Tm (Extreme time \(cache misses\): Reading items in order is cache-friendly, whereas jumping to random positions slows down at large) Tj ET
+0.12 g
+BT /F1 8.0 Tf 1 0 0 1 64.0 557.5 Tm (sizes.) Tj ET
+0.15 g
+BT /F2 8.0 Tf 1 0 0 1 56.0 545.5 Tm (\225) Tj ET
+0.12 g
+BT /F1 8.0 Tf 1 0 0 1 64.0 545.5 Tm (Extreme space \(wasted memory\): Growing huge and deleting most items leaves unused space behind because ArrayList does not) Tj ET
+0.12 g
+BT /F1 8.0 Tf 1 0 0 1 64.0 535.0 Tm (shrink automatically.) Tj ET
+0.15 g
+BT /F2 8.0 Tf 1 0 0 1 56.0 523.0 Tm (\225) Tj ET
+0.12 g
+BT /F1 8.0 Tf 1 0 0 1 64.0 523.0 Tm (Sample hypothesis: Testing whether telling ArrayList its final size up front makes a statistically significant difference in speed and) Tj ET
+0.12 g
+BT /F1 8.0 Tf 1 0 0 1 64.0 512.5 Tm (wasted memory versus growing from empty.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000354 00000 n 
+0000000456 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4111
+%%EOF

@@ -1,0 +1,17 @@
+*Topic*
+
+"Performance Benchmarking of Java Collections Framework: A Comparative Empirical Study on Time and Space Complexity"*
+•⁠  ⁠Data: Self-generated through Java programs
+•⁠  ⁠Tools: Java (JUnit, JMH benchmarking tool)
+•⁠  ⁠Syllabus fit: Quantitative research, data preparation, hypothesis testing
+
+* Aim * 
+Write a research paper on above topic..
+
+* to do * 
+Understand what topic is 
+what to search for 
+and what to build on 
+
+*the way we'll do it *
+understand the project first the slowly work on the main paper find resources and fix what we need to do 

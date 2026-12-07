@@ -1,0 +1,589 @@
+{
+  "generatedAt": "2026-12-07T17:38:01.064877400Z",
+  "entries": [
+    {
+      "timestamp": "2026-12-07T17:23:43.795492100Z",
+      "level": "INFO",
+      "collection": null,
+      "scenario": null,
+      "n": null,
+      "message": "Discovered 18 test(s) [quick]"
+    },
+    {
+      "timestamp": "2026-12-07T17:23:53.429093400Z",
+      "level": "INFO",
+      "collection": "ArrayDeque",
+      "scenario": "Append",
+      "n": 100,
+      "message": "n\u003d100     | 474.4 ± 251.7 ns | alloc\u003d1048 B | space\u003d2088 B (20.9 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:24:00.641068400Z",
+      "level": "INFO",
+      "collection": "ArrayDeque",
+      "scenario": "Append",
+      "n": 1000,
+      "message": "n\u003d1000    | 5518.7 ± 1371.4 ns | alloc\u003d28880 B | space\u003d21072 B (21.1 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:24:07.858726900Z",
+      "level": "INFO",
+      "collection": "ArrayDeque",
+      "scenario": "Append",
+      "n": 10000,
+      "message": "n\u003d10000   | 57381.2 ± 45612.0 ns | alloc\u003d329634 B | space\u003d217280 B (21.7 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:24:15.449333800Z",
+      "level": "INFO",
+      "collection": "ArrayDeque",
+      "scenario": "Append",
+      "n": 100000,
+      "message": "n\u003d100000  | 1331219.4 ± 1361306.0 ns | alloc\u003d2902013 B | space\u003d2034696 B (20.3 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:24:24.041110900Z",
+      "level": "INFO",
+      "collection": "ArrayDeque",
+      "scenario": "HeadInsert",
+      "n": 100,
+      "message": "n\u003d100     | 1060.9 ± 498.8 ns | alloc\u003d1048 B | space\u003d2088 B (20.9 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:24:32.765489800Z",
+      "level": "INFO",
+      "collection": "ArrayDeque",
+      "scenario": "HeadInsert",
+      "n": 1000,
+      "message": "n\u003d1000    | 23801.3 ± 5399.9 ns | alloc\u003d28881 B | space\u003d21072 B (21.1 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:24:41.502114Z",
+      "level": "INFO",
+      "collection": "ArrayDeque",
+      "scenario": "HeadInsert",
+      "n": 10000,
+      "message": "n\u003d10000   | 221895.5 ± 154327.8 ns | alloc\u003d329639 B | space\u003d217280 B (21.7 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:24:50.102486700Z",
+      "level": "INFO",
+      "collection": "ArrayDeque",
+      "scenario": "HeadInsert",
+      "n": 100000,
+      "message": "n\u003d100000  | 1604220.2 ± 1044623.7 ns | alloc\u003d2902020 B | space\u003d2034696 B (20.3 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:24:58.538095400Z",
+      "level": "INFO",
+      "collection": "ArrayList",
+      "scenario": "Append",
+      "n": 100,
+      "message": "n\u003d100     | 1451.1 ± 2017.7 ns | alloc\u003d1400 B | space\u003d2080 B (20.8 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:25:07.102679700Z",
+      "level": "INFO",
+      "collection": "ArrayList",
+      "scenario": "Append",
+      "n": 1000,
+      "message": "n\u003d1000    | 15471.1 ± 12005.4 ns | alloc\u003d28976 B | space\u003d20976 B (21.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:25:15.967402800Z",
+      "level": "INFO",
+      "collection": "ArrayList",
+      "scenario": "Append",
+      "n": 10000,
+      "message": "n\u003d10000   | 181453.7 ± 261003.4 ns | alloc\u003d326925 B | space\u003d216256 B (21.6 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:25:23.938754900Z",
+      "level": "INFO",
+      "collection": "ArrayList",
+      "scenario": "Append",
+      "n": 100000,
+      "message": "n\u003d100000  | 367279.1 ± 72559.9 ns | alloc\u003d2878914 B | space\u003d2026880 B (20.3 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:25:31.095531700Z",
+      "level": "INFO",
+      "collection": "ArrayList",
+      "scenario": "HeadInsert",
+      "n": 100,
+      "message": "n\u003d100     | 2462.8 ± 313.1 ns | alloc\u003d1400 B | space\u003d2080 B (20.8 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:25:38.230118800Z",
+      "level": "INFO",
+      "collection": "ArrayList",
+      "scenario": "HeadInsert",
+      "n": 1000,
+      "message": "n\u003d1000    | 41822.5 ± 25417.5 ns | alloc\u003d28977 B | space\u003d20976 B (21.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:25:45.374159400Z",
+      "level": "INFO",
+      "collection": "ArrayList",
+      "scenario": "HeadInsert",
+      "n": 5000,
+      "message": "n\u003d5000    | 380129.2 ± 35002.5 ns | alloc\u003d153202 B | space\u003d105024 B (21.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:25:52.542907900Z",
+      "level": "INFO",
+      "collection": "ArrayList",
+      "scenario": "HeadInsert",
+      "n": 20000,
+      "message": "n\u003d20000   | 8536803.0 ± 589157.9 ns | alloc\u003d571488 B | space\u003d404360 B (20.2 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:25:59.715727400Z",
+      "level": "INFO",
+      "collection": "ArrayList",
+      "scenario": "PreSizedAppend",
+      "n": 100,
+      "message": "n\u003d100     | 218.9 ± 81.7 ns | alloc\u003d440 B | space\u003d2040 B (20.4 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:26:06.864339700Z",
+      "level": "INFO",
+      "collection": "ArrayList",
+      "scenario": "PreSizedAppend",
+      "n": 1000,
+      "message": "n\u003d1000    | 2789.5 ± 568.7 ns | alloc\u003d17992 B | space\u003d20040 B (20.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:26:14.186188900Z",
+      "level": "INFO",
+      "collection": "ArrayList",
+      "scenario": "PreSizedAppend",
+      "n": 10000,
+      "message": "n\u003d10000   | 70385.1 ± 129915.1 ns | alloc\u003d197994 B | space\u003d200040 B (20.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:26:22.268625Z",
+      "level": "INFO",
+      "collection": "ArrayList",
+      "scenario": "PreSizedAppend",
+      "n": 100000,
+      "message": "n\u003d100000  | 810100.4 ± 1316225.5 ns | alloc\u003d1998015 B | space\u003d2000040 B (20.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:26:29.466393100Z",
+      "level": "INFO",
+      "collection": "ArrayList",
+      "scenario": "RandomRead",
+      "n": 100,
+      "message": "n\u003d100     | 86.3 ± 34.3 ns | alloc\u003d24 B | space\u003d2040 B (20.4 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:26:36.945738900Z",
+      "level": "INFO",
+      "collection": "ArrayList",
+      "scenario": "RandomRead",
+      "n": 1000,
+      "message": "n\u003d1000    | 1384.6 ± 2386.4 ns | alloc\u003d24 B | space\u003d20040 B (20.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:26:45.766416100Z",
+      "level": "INFO",
+      "collection": "ArrayList",
+      "scenario": "RandomRead",
+      "n": 10000,
+      "message": "n\u003d10000   | 31028.9 ± 9763.9 ns | alloc\u003d25 B | space\u003d200040 B (20.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:26:53.235734700Z",
+      "level": "INFO",
+      "collection": "ArrayList",
+      "scenario": "RandomRead",
+      "n": 100000,
+      "message": "n\u003d100000  | 353624.6 ± 607548.8 ns | alloc\u003d34 B | space\u003d2000040 B (20.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:27:00.638566800Z",
+      "level": "INFO",
+      "collection": "ArrayList",
+      "scenario": "ShrinkWithoutTrim",
+      "n": 100,
+      "message": "n\u003d100     | 729.0 ± 334.0 ns | alloc\u003d440 B | space\u003d600 B (60.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:27:08.545605800Z",
+      "level": "INFO",
+      "collection": "ArrayList",
+      "scenario": "ShrinkWithoutTrim",
+      "n": 1000,
+      "message": "n\u003d1000    | 20860.6 ± 5498.0 ns | alloc\u003d17993 B | space\u003d5640 B (56.4 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:27:17.762831300Z",
+      "level": "INFO",
+      "collection": "ArrayList",
+      "scenario": "ShrinkWithoutTrim",
+      "n": 10000,
+      "message": "n\u003d10000   | 217161.5 ± 181962.8 ns | alloc\u003d197998 B | space\u003d56040 B (56.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:27:26.825220200Z",
+      "level": "INFO",
+      "collection": "ArrayList",
+      "scenario": "ShrinkWithoutTrim",
+      "n": 100000,
+      "message": "n\u003d100000  | 1301429.4 ± 2188358.4 ns | alloc\u003d1998028 B | space\u003d560040 B (56.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:27:34.679297900Z",
+      "level": "INFO",
+      "collection": "HashMap",
+      "scenario": "HashCollision",
+      "n": 100,
+      "message": "n\u003d100     | 13671.6 ± 16580.8 ns | alloc\u003d12816 B | space\u003d9888 B (98.9 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:27:46.586132600Z",
+      "level": "INFO",
+      "collection": "HashMap",
+      "scenario": "HashCollision",
+      "n": 1000,
+      "message": "n\u003d1000    | 425177.4 ± 415735.5 ns | alloc\u003d134763 B | space\u003d96256 B (96.3 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:28:00.287735400Z",
+      "level": "INFO",
+      "collection": "HashMap",
+      "scenario": "HashCollision",
+      "n": 5000,
+      "message": "n\u003d5000    | 3797185.2 ± 5453254.1 ns | alloc\u003d664014 B | space\u003d472832 B (94.6 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:28:15.224986700Z",
+      "level": "INFO",
+      "collection": "HashMap",
+      "scenario": "HashCollision",
+      "n": 20000,
+      "message": "n\u003d20000   | 15597213.5 ± 23098989.8 ns | alloc\u003d2660933 B | space\u003d1891136 B (94.6 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:28:29.811411400Z",
+      "level": "INFO",
+      "collection": "HashMap",
+      "scenario": "Lookup",
+      "n": 100,
+      "message": "n\u003d100     | 2753.5 ± 7206.2 ns | alloc\u003d24 B | space\u003d5888 B (58.9 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:28:44.600235500Z",
+      "level": "INFO",
+      "collection": "HashMap",
+      "scenario": "Lookup",
+      "n": 1000,
+      "message": "n\u003d1000    | 16824.5 ± 19844.2 ns | alloc\u003d24 B | space\u003d70208 B (70.2 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:28:57.549769500Z",
+      "level": "INFO",
+      "collection": "HashMap",
+      "scenario": "Lookup",
+      "n": 10000,
+      "message": "n\u003d10000   | 401884.8 ± 455684.0 ns | alloc\u003d34 B | space\u003d703552 B (70.4 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:29:15.042347900Z",
+      "level": "INFO",
+      "collection": "HashMap",
+      "scenario": "Lookup",
+      "n": 100000,
+      "message": "n\u003d100000  | 39395724.9 ± 121771524.6 ns | alloc\u003d826 B | space\u003d7446592 B (74.5 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:29:27.821092600Z",
+      "level": "INFO",
+      "collection": "HashMap",
+      "scenario": "PreSizedPut",
+      "n": 100,
+      "message": "n\u003d100     | 5138.9 ± 4618.0 ns | alloc\u003d4288 B | space\u003d5888 B (58.9 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:29:46.428015600Z",
+      "level": "INFO",
+      "collection": "HashMap",
+      "scenario": "PreSizedPut",
+      "n": 1000,
+      "message": "n\u003d1000    | 66433.0 ± 106421.8 ns | alloc\u003d40258 B | space\u003d56256 B (56.3 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:30:00.935794100Z",
+      "level": "INFO",
+      "collection": "HashMap",
+      "scenario": "PreSizedPut",
+      "n": 10000,
+      "message": "n\u003d10000   | 703115.4 ± 1094899.2 ns | alloc\u003d385616 B | space\u003d545600 B (54.6 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:30:14.660625Z",
+      "level": "INFO",
+      "collection": "HashMap",
+      "scenario": "PreSizedPut",
+      "n": 100000,
+      "message": "n\u003d100000  | 47181320.5 ± 42816603.8 ns | alloc\u003d4249646 B | space\u003d5848640 B (58.5 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:30:28.182429600Z",
+      "level": "INFO",
+      "collection": "HashMap",
+      "scenario": "Put",
+      "n": 100,
+      "message": "n\u003d100     | 8436.6 ± 6192.4 ns | alloc\u003d5312 B | space\u003d5888 B (58.9 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:30:42.709180700Z",
+      "level": "INFO",
+      "collection": "HashMap",
+      "scenario": "Put",
+      "n": 1000,
+      "message": "n\u003d1000    | 418989.3 ± 2814953.6 ns | alloc\u003d48501 B | space\u003d56256 B (56.3 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:30:56.410318400Z",
+      "level": "INFO",
+      "collection": "HashMap",
+      "scenario": "Put",
+      "n": 10000,
+      "message": "n\u003d10000   | 1570479.5 ± 1513388.6 ns | alloc\u003d451269 B | space\u003d545600 B (54.6 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:31:12.169828900Z",
+      "level": "INFO",
+      "collection": "HashMap",
+      "scenario": "Put",
+      "n": 100000,
+      "message": "n\u003d100000  | 96744316.0 ± 61143619.1 ns | alloc\u003d5299302 B | space\u003d5848640 B (58.5 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:31:26.161152Z",
+      "level": "INFO",
+      "collection": "HashSet",
+      "scenario": "AddAndContains",
+      "n": 100,
+      "message": "n\u003d100     | 15135.5 ± 16915.2 ns | alloc\u003d5328 B | space\u003d5920 B (59.2 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:31:40.433363600Z",
+      "level": "INFO",
+      "collection": "HashSet",
+      "scenario": "AddAndContains",
+      "n": 1000,
+      "message": "n\u003d1000    | 199248.2 ± 264163.9 ns | alloc\u003d48516 B | space\u003d56288 B (56.3 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:31:51.556843200Z",
+      "level": "INFO",
+      "collection": "HashSet",
+      "scenario": "AddAndContains",
+      "n": 10000,
+      "message": "n\u003d10000   | 942593.2 ± 282033.3 ns | alloc\u003d451273 B | space\u003d545632 B (54.6 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:32:05.341781300Z",
+      "level": "INFO",
+      "collection": "HashSet",
+      "scenario": "AddAndContains",
+      "n": 100000,
+      "message": "n\u003d100000  | 96503340.0 ± 145506008.5 ns | alloc\u003d5299607 B | space\u003d5848672 B (58.5 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:32:19.354984800Z",
+      "level": "INFO",
+      "collection": "LinkedList",
+      "scenario": "Append",
+      "n": 100,
+      "message": "n\u003d100     | 7757.4 ± 27730.1 ns | alloc\u003d2432 B | space\u003d4032 B (40.3 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:32:31.640711500Z",
+      "level": "INFO",
+      "collection": "LinkedList",
+      "scenario": "Append",
+      "n": 1000,
+      "message": "n\u003d1000    | 42048.3 ± 85632.1 ns | alloc\u003d37985 B | space\u003d40032 B (40.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:32:45.116175700Z",
+      "level": "INFO",
+      "collection": "LinkedList",
+      "scenario": "Append",
+      "n": 10000,
+      "message": "n\u003d10000   | 338378.3 ± 118106.9 ns | alloc\u003d397994 B | space\u003d400032 B (40.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:32:58.343071700Z",
+      "level": "INFO",
+      "collection": "LinkedList",
+      "scenario": "Append",
+      "n": 100000,
+      "message": "n\u003d100000  | 5213887.1 ± 5253861.8 ns | alloc\u003d3998109 B | space\u003d4000032 B (40.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:33:11.423021600Z",
+      "level": "INFO",
+      "collection": "LinkedList",
+      "scenario": "HeadInsert",
+      "n": 100,
+      "message": "n\u003d100     | 3644.5 ± 5272.3 ns | alloc\u003d2432 B | space\u003d4032 B (40.3 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:33:24.384851300Z",
+      "level": "INFO",
+      "collection": "LinkedList",
+      "scenario": "HeadInsert",
+      "n": 1000,
+      "message": "n\u003d1000    | 39257.9 ± 77537.9 ns | alloc\u003d37985 B | space\u003d40032 B (40.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:33:37.928736900Z",
+      "level": "INFO",
+      "collection": "LinkedList",
+      "scenario": "HeadInsert",
+      "n": 10000,
+      "message": "n\u003d10000   | 594889.3 ± 566229.3 ns | alloc\u003d397999 B | space\u003d400032 B (40.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:33:50.676780300Z",
+      "level": "INFO",
+      "collection": "LinkedList",
+      "scenario": "HeadInsert",
+      "n": 100000,
+      "message": "n\u003d100000  | 4873194.9 ± 4064790.7 ns | alloc\u003d3998112 B | space\u003d4000032 B (40.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:34:03.156009400Z",
+      "level": "INFO",
+      "collection": "LinkedList",
+      "scenario": "RandomRead",
+      "n": 100,
+      "message": "n\u003d100     | 4516.1 ± 2005.0 ns | alloc\u003d24 B | space\u003d4032 B (40.3 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:34:15.948842100Z",
+      "level": "INFO",
+      "collection": "LinkedList",
+      "scenario": "RandomRead",
+      "n": 1000,
+      "message": "n\u003d1000    | 862452.9 ± 835601.6 ns | alloc\u003d45 B | space\u003d40032 B (40.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:34:28.390821800Z",
+      "level": "INFO",
+      "collection": "LinkedList",
+      "scenario": "RandomRead",
+      "n": 5000,
+      "message": "n\u003d5000    | 35991276.4 ± 45562339.0 ns | alloc\u003d871 B | space\u003d200032 B (40.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:34:41.491193200Z",
+      "level": "INFO",
+      "collection": "LinkedList",
+      "scenario": "RandomRead",
+      "n": 15000,
+      "message": "n\u003d15000   | 367221520.0 ± 586579090.7 ns | alloc\u003d6261 B | space\u003d600032 B (40.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:34:53.460465800Z",
+      "level": "INFO",
+      "collection": "TreeMap",
+      "scenario": "Put",
+      "n": 100,
+      "message": "n\u003d100     | 10821.3 ± 24567.9 ns | alloc\u003d4048 B | space\u003d5648 B (56.5 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:35:03.062959500Z",
+      "level": "INFO",
+      "collection": "TreeMap",
+      "scenario": "Put",
+      "n": 1000,
+      "message": "n\u003d1000    | 141933.9 ± 216903.7 ns | alloc\u003d40052 B | space\u003d56048 B (56.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:35:11.360487300Z",
+      "level": "INFO",
+      "collection": "TreeMap",
+      "scenario": "Put",
+      "n": 10000,
+      "message": "n\u003d10000   | 2804406.7 ± 2010529.0 ns | alloc\u003d400125 B | space\u003d560048 B (56.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:35:22.234017900Z",
+      "level": "INFO",
+      "collection": "TreeMap",
+      "scenario": "Put",
+      "n": 100000,
+      "message": "n\u003d100000  | 251767906.7 ± 374221418.8 ns | alloc\u003d4003977 B | space\u003d5600048 B (56.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:35:40.767002600Z",
+      "level": "INFO",
+      "collection": "TreeMap",
+      "scenario": "SortedInsert",
+      "n": 100,
+      "message": "n\u003d100     | 9260.3 ± 9074.9 ns | alloc\u003d4048 B | space\u003d5648 B (56.5 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:35:59.071934600Z",
+      "level": "INFO",
+      "collection": "TreeMap",
+      "scenario": "SortedInsert",
+      "n": 1000,
+      "message": "n\u003d1000    | 182651.1 ± 145358.3 ns | alloc\u003d40053 B | space\u003d56048 B (56.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:36:24.582790400Z",
+      "level": "INFO",
+      "collection": "TreeMap",
+      "scenario": "SortedInsert",
+      "n": 10000,
+      "message": "n\u003d10000   | 6712892.4 ± 8776791.5 ns | alloc\u003d400154 B | space\u003d560048 B (56.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:36:50.020267100Z",
+      "level": "INFO",
+      "collection": "TreeMap",
+      "scenario": "SortedInsert",
+      "n": 100000,
+      "message": "n\u003d100000  | 62313016.3 ± 41253909.9 ns | alloc\u003d4001457 B | space\u003d5600048 B (56.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:37:07.432462200Z",
+      "level": "INFO",
+      "collection": "TreeSet",
+      "scenario": "AddAndContains",
+      "n": 100,
+      "message": "n\u003d100     | 19002.1 ± 22621.4 ns | alloc\u003d4064 B | space\u003d5680 B (56.8 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:37:17.104967Z",
+      "level": "INFO",
+      "collection": "TreeSet",
+      "scenario": "AddAndContains",
+      "n": 1000,
+      "message": "n\u003d1000    | 485448.6 ± 587367.7 ns | alloc\u003d40077 B | space\u003d56080 B (56.1 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:37:33.286388Z",
+      "level": "INFO",
+      "collection": "TreeSet",
+      "scenario": "AddAndContains",
+      "n": 10000,
+      "message": "n\u003d10000   | 30292227.2 ± 94658508.7 ns | alloc\u003d400593 B | space\u003d560080 B (56.0 B/elem)"
+    },
+    {
+      "timestamp": "2026-12-07T17:38:00.759870900Z",
+      "level": "INFO",
+      "collection": "TreeSet",
+      "scenario": "AddAndContains",
+      "n": 100000,
+      "message": "n\u003d100000  | 690599160.0 ± 1363713174.7 ns | alloc\u003d4007002 B | space\u003d5600080 B (56.0 B/elem)"
+    }
+  ]
+}

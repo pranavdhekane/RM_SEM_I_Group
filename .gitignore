@@ -1,0 +1,25 @@
+# Maven build output
+target/
+
+# Java & logs
+*.class
+*.jar
+!/.mvn/wrapper/maven-wrapper.jar
+hs_err_pid*.log
+replay_pid*.log
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Uncomment below if you prefer not to commit generated JSON runs
+# results/
